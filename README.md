@@ -76,17 +76,13 @@ demo.launch(share=True)
 ### OUTPUT:
 
 **Model Initialization Output:**
-```text
-Enter HF API Key: ··········
-Model loaded!
-```
+<img width="926" height="372" alt="image" src="https://github.com/user-attachments/assets/e10c477c-8238-4d69-8b22-0baabcb0df88" />
+
 
 **Gradio Launch Output:**
-```text
-Colab notebook detected. To show errors in colab notebook, set debug=True in launch()
-* Running on public URL: https://a08ef5defe203b828f.gradio.live
-```
-- Entered prompts in the **Prompt** textbox, adjusted **Max new tokens** with the slider, and received generated LLM completions in the **Completion** textbox.
+<img width="1042" height="620" alt="image" src="https://github.com/user-attachments/assets/a153f13c-9fe5-4cac-bacf-aa43209de446" />
+
+
 
 ### RESULT:
 Thus, the Text Generation / Chat with LLM prototype using `Qwen/Qwen2.5-0.5B-Instruct` and the Gradio framework (`EX08.ipynb`) was successfully implemented, executed, and verified.
